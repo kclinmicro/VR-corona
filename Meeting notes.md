@@ -1,4 +1,40 @@
 Welcome to the VR-corona wiki!
+
+## 2026-06-04
+Discussion about the files to be delivered and storage in Bianca.
+
+Spring files:
+
+10 prov -> 1GB
+100 prover -> 10GB
+500 prover -> 50 GB
+700 prover -> 70GB
+1000 -> 100GB
+50000 -> 5TB
+
+Fastq files
+
+10 prov -> 4GB
+100 prover -> 40GB
+500 prover -> 200GB
+700 prover -> 280GB
+1000 -> 400GB
+50000 -> 20TB
+
+
+Analysis:
+375M for the test data
+375M * 100 -> 37GB
+
+From the analysis, we are going to keep around 12M for each sample.
+We will need to save after the analysis of each batch:
+ivar - > variants file
+freja/demix
+sample.consenus.fa
+bam files for files with mixed variants.
+
+
+
 ## 2026-04-24
 
 - Robert managed to run V-pipe locally, adjust the reads length threshold to ~100 during preprocessing and re-run analysis
