@@ -1,5 +1,9 @@
 Welcome to the VR-corona wiki!
 
+## 2026-06-08
+
+Vi kan gärna fundera tillsammans med Lili om vi behöver variant-filen eller om det räcker med denna fil från LoFreq / iVar.
+
 ## 2026-06-04
 Discussion about the files to be delivered and storage in Bianca.
 
@@ -32,7 +36,6 @@ ivar - > variants file
 freja/demix
 sample.consenus.fa
 bam files for files with mixed variants.
-
 
 
 ## 2026-04-24
