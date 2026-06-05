@@ -1,5 +1,33 @@
 Welcome to the VR-corona wiki!
 
+## 2026-06-05
+
+### viralrecon params
+Only keep those steps:
+- bowtie2
+- ivar
+- freya
+- nextclade
+
+If the `nonACTGN%` and `totalmissing` (nextclade ) > certain threshold, then remove bam files to save the storage space ---> Robert will check the proper thresholds. 
+
+Arguments used in iVar
+```
+process {
+    withName: 'IVAR_CONSENSUS' {
+        ext.args = '-t 0.95 -q 30 -m 100 -n N'
+    }
+    withName: 'IVAR_VARIANTS' {
+        ext.args = 't 0.05 -q 30 -m 100'
+    }
+```  
+## Actions
+- Sofia is testing the data transfer and decompress.
+- Sofia will check the total running time of the Bianca project
+- Lili will prepare the viralrecon params.yml
+- Lili includes lofreq to viralrecon
+
+
 ## 2026-06-08
 
 Vi kan gärna fundera tillsammans med Lili om vi behöver variant-filen eller om det räcker med denna fil från LoFreq / iVar.
