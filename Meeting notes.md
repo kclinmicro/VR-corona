@@ -1,5 +1,24 @@
 Welcome to the VR-corona wiki!
 
+## 2026-07-10
+
+We need more files to be removed:
+- Samtools stats
+- Bowtie2: log files
+- Variants/ivar/log files
+- Bcftools_stats
+- Vcf files in ivar: vcf.gz.tbi
+- Fastp? 
+
+ToDo:
+* ivar consensus 95 and what does it mean with the mixed variants
+* Remove pipeline_info folder after analysis is complete
+* Freja vs ivar: variant table -> check alignment and what is the difference
+* Run analysis with 50 samples and cutoff 10 in totalnonACTG column (eventually 15, we will check again) in nextclade 
+* We remove bam files if we find more than one lineage in freja demix
+* Create excel file to keep track of what samples have been analysed
+* Histogram to visualise the totalnonCGAT from tsv file of nextclade
+
 ## 2026-06-05
 
 ### viralrecon params
