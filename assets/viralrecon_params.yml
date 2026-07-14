@@ -1,0 +1,40 @@
+platform: illumina
+protocol: amplicon
+
+genome: "MN908947.3"
+primer_set: "artic"
+primer_set_version: 3
+
+genomes:
+  "MN908947.3":
+    fasta: "/proj/naiss2026-4-549/assets/reference_primer/GCA_009858895.3_ASM985889v3_genomic.200409.fna.gz"
+    gff: "/proj/naiss2026-4-549/assets/reference_primer/GCA_009858895.3_ASM985889v3_genomic.200409.gff.gz"
+
+    nextclade_dataset_v3pl: "/proj/naiss2026-4-549/assets/reference_primer/nextclade_sars-cov-2_MN908947_2026-04-21--09-39-50Z.tar.gz"
+    nextclade_dataset_name: "sars-cov-2"
+    nextclade_dataset_tag_v3pl: "2026-04-21--09-39-50Z"
+
+    primer_sets:
+      artic:
+        "3":
+          primer_bed: "/proj/naiss2026-4-549/assets/reference_primer/nCoV-2019.primer.bed"
+
+variant_caller: ivar
+consensus_caller: ivar
+freyja_repeats: 100
+freyja_db_name: "freyja_db"
+freyja_barcodes: "/proj/naiss2026-4-549/assets/freyja_db_260617/usher_barcodes.feather"
+freyja_lineages: "/proj/naiss2026-4-549/assets/freyja_db_260617/curated_lineages.json"
+
+skip_fastqc: true
+skip_multiqc: true
+skip_assembly: true
+skip_kraken2: true
+skip_picard_metrics: true
+skip_snpeff: true
+skip_variants_long_table: true
+skip_mosdepth: true
+skip_pangolin: true
+skip_variants_quast: true
+skip_consensus_plots: true
+skip_freyja_boot: true
