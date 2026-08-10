@@ -13,11 +13,19 @@ source activate /proj/naiss2026-4-549/conda_env/bioinfotools
 
 INPUT_DIR="/proj/naiss2026-4-549/test_batch_1_50_samples"
 
-find "$INPUT_DIR" -type f -name "*.spring" | while read -r f; do
-    base=${f%.spring}
+with open("lineages.tsv", "w", newline="") as out:
+    writer = csv.writer(out, delimiter="\t")
+    writer.writerow(["filename", "lineages"])
 
-    spring -d -i "$f" \
-        -o "${base}_R1_001.fastq" "${base}_R2_001.fastq"
+    for file in sorted(input_dir.glob("*.tsv")):
+        lineage = ""
 
-    pigz "${base}_R1_001.fastq" "${base}_R2_001.fastq"
-done
+        with open(file) as f:
+            for line in f:
+                if line.startswith("lineages"):
+                    parts = line.split(None, 1)
+                    if len(parts) > 1:
+                        lineage = parts[1].strip()
+                    break
+
+        writer.writerow([file.stem, lineage])
