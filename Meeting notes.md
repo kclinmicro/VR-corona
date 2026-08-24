@@ -1,5 +1,17 @@
 Welcome to the VR-corona wiki!
 
+## 2026-08-24
+- What is depth cut-off, resid in freyja
+- Robert: Send a table regarding pango designation
+- Sofia: Double check that samples that got No lineages? have NNNs in consensus
+- Sofia: Remove bam files for samples with < in nextclade
+- Robert: Send script for major/minor variants
+
+Next steps:
+Continue with batch_2
+Look at vcf files. How do we reconstruct major/minor variants. (pseudohaplotypes)
+
+
 ## 2026-07-10
 
 We need more files to be removed:
