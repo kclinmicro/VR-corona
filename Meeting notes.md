@@ -2,7 +2,8 @@ Welcome to the VR-corona wiki!
 
 ## 2026-11-23
 - Try to have major/minor for batch 1 and afterwards check more nextclade p (private mutations)
-- Private mutations-used in nextclade 
+- Private mutations-used in nextclade
+- Maybe map back to read level
 
 ## 2026-08-24
 - What is depth cut-off, resid in freyja
